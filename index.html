@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دوره جامع طراحی UI فارسی | از صفر تا حرفه‌ای</title>
+<meta name="description" content="دوره کامل طراحی رابط کاربری به زبان فارسی با پروژه‌های واقعی. مناسب مبتدی تا پیشرفته.">
+<style>
+:root { --bg: #0f0f0f; --fg: #f5f5f5; --accent: #ffffff; --muted: #a0a0a0; --card: #1a1a1a; }
+@media (prefers-color-scheme: light) { :root { --bg: #ffffff; --fg: #111111; --accent: #000000; --muted: #666666; --card: #f8f8f8; } }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header { padding: 24px 0; border-bottom: 1px solid #333; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 700; font-size: 1.4rem; }
+.hero { padding: 80px 0; text-align: center; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 16px; font-weight: 800; }
+.hero p { font-size: 1.2rem; color: var(--muted); max-width: 700px; margin: 0 auto 32px; }
+.btn { display: inline-block; background: var(--accent); color: var(--bg); padding: 14px 32px; text-decoration: none; border-radius: 4px; font-weight: 600; transition: opacity .2s; }
+.btn:hover { opacity: .85; }
+section { padding: 70px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+.card { background: var(--card); padding: 28px; border-radius: 8px; border: 1px solid #222; }
+h2 { font-size: 2rem; margin-bottom: 24px; text-align: center; }
+.price { font-size: 2.5rem; font-weight: 800; margin: 16px 0; }
+footer { padding: 40px 0; text-align: center; color: var(--muted); border-top: 1px solid #333; }
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">UI فارسی</div>
+      <a href="#buy" class="btn">ثبت‌نام</a>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <h1>طراحی UI حرفه‌ای<br>به زبان فارسی</h1>
+    <p>از مبانی تا ساخت سیستم طراحی کامل. با پروژه‌های واقعی برای بازار کار ایران و بین‌المللی.</p>
+    <a href="#buy" class="btn">شروع یادگیری — ۴,۹۰۰,۰۰۰ تومان</a>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <h2>آنچه یاد می‌گیرید</h2>
+    <div class="grid">
+      <div class="card"><h3>مبانی UI/UX</h3><p>اصول بصری، تایپوگرافی فارسی، فاصله‌گذاری و سلسله‌مراتب.</p></div>
+      <div class="card"><h3>Figma پیشرفته</h3><p>کامپوننت، واریانت، اتولayout و سیستم طراحی.</p></div>
+      <div class="card"><h3>پروژه واقعی</h3><p>طراحی اپلیکیشن بانک، فروشگاه و داشبورد مدیریتی.</p></div>
+    </div>
+  </div>
+</section>
+<section id="buy" style="background: var(--card);">
+  <div class="container" style="text-align: center;">
+    <h2>ثبت‌نام در دوره</h2>
+    <div class="price">۴,۹۰۰,۰۰۰ تومان</div>
+    <p style="margin-bottom: 24px; color: var(--muted);">دسترسی مادام‌العمر + به‌روزرسانی رایگان + پشتیبانی تلگرام</p>
+    <a href="https://t.me/beigrules" class="btn">خرید و شروع فوری</a>
+  </div>
+</section>
+<footer>
+  <div class="container">© ۱۴۰۵ — ساخته شده برای GitHub Pages | Minimal Mono</div>
+</footer>
+</body>
+</html>
